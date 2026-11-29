@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GoCERN 2027</title>
+<style>
+body {font-family:Arial,sans-serif;background:#08182e;color:white;text-align:center;padding:20px;}
+h1 {color:#38bdf8;}
+button {background:#173d65;color:white;border:1px solid #38bdf8;border-radius:12px;padding:20px;margin:5px;font-size:18px;cursor:pointer;}
+#info {background:#142b47;padding:25px;border-radius:15px;margin-top:20px;line-height:1.6;}
+</style>
+</head>
+<body>
+<h1>GoCERN 2027</h1>
+<p>Summer School | Αρσάκεια Εκάλης</p>
+<h2>Particle Explorer</h2>
+<p>Επίλεξε ένα σωματίδιο για να το γνωρίσεις.</p>
+<button onclick="show('up')">Up quark</button>
+<button onclick="show('down')">Down quark</button>
+<button onclick="show('electron')">Electron</button>
+<button onclick="show('neutrino')">Neutrino</button>
+<button onclick="show('photon')">Photon</button>
+<button onclick="show('gluon')">Gluon</button>
+<button onclick="show('higgs')">Higgs</button>
+<div id="info">Ανακάλυψε τον κόσμο των στοιχειωδών σωματιδίων!</div>
+<script>
+const particles = {
+up:"Up quark: Κουάρκ με ηλεκτρικό φορτίο +2/3 e.",
+down:"Down quark: Κουάρκ με ηλεκτρικό φορτίο -1/3 e.",
+electron:"Ηλεκτρόνιο: Λεπτόνιο με ηλεκτρικό φορτίο -e.",
+neutrino:"Νετρίνο: Ηλεκτρικά ουδέτερο λεπτόνιο με πολύ μικρή μάζα.",
+photon:"Φωτόνιο: Φορέας της ηλεκτρομαγνητικής αλληλεπίδρασης.",
+gluon:"Γκλουόνιο: Φορέας της ισχυρής αλληλεπίδρασης μεταξύ κουάρκ.",
+higgs:"Μποζόνιο Higgs: Σωματίδιο που συνδέεται με το πεδίο Higgs. Ανακαλύφθηκε στο CERN το 2012."
+};
+function show(p){document.getElementById("info").textContent=particles[p];}
+</script>
+</body>
+</html>
